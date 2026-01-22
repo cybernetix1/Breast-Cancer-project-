@@ -1,0 +1,7 @@
+
+Name: Odishika Darell
+Matric Number: 22cg031899
+Machine Learning Algorithm Used: Support Vector Machine (SVM)
+Model Persistence Method: Joblib
+Live URL of Hosted Application: 
+GitHub Repository Link: 
